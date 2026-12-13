@@ -1,7 +1,7 @@
 package h.Hchat.hooks.core
 
 import h.Hchat.hooks.api.core.WechatApiFeature
-import h.Hchat.hooks.items.audiotransform.AudioTransformFeature
+import h.Hchat.hooks.items.audiotransform.AudioTransformShortcutFeature
 import h.Hchat.hooks.items.antirecall.AntiRecallFeature
 import h.Hchat.hooks.items.atallnotify.AtAllNotificationBlockFeature
 import h.Hchat.hooks.items.automessageforward.AutoMessageForwardFeature
@@ -137,6 +137,7 @@ object FeatureRegistry {
             .register(QuoteDeleteClearFeature())
             .register(SwipeQuoteFeature())
             .register(AudioTransformFeature())
+            .register(AudioTransformShortcutFeature())
             .register(FakeVoiceDurationFeature())
             .register(ChatTimeStyleFeature())
             .register(InputHintFeature())
